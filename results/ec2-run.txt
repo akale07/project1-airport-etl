@@ -1,0 +1,135 @@
+ip-172-31-27-138.ec2.internal
+Tue Dec  1 20:36:22 UTC 2026
+Client:
+ Version:           25.0.14
+ API version:       1.44
+ Go version:        go1.26.10-X:nodwarf5
+ Git commit:        0bab007
+ Built:             Wed Nov 11 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          25.0.18
+  API version:      1.44 (minimum version 1.24)
+  Go version:       go1.26.10-X:nodwarf5
+  Git commit:       eaa0057
+  Built:            Wed Nov 11 00:00:00 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.3.7+unknown
+  GitCommit:        
+ runc:
+  Version:          1.4.3
+  GitCommit:        bb14dabeb7185bb72c8c86735d090dcb20f36587
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Client:
+ Version:           25.0.14
+ API version:       1.44
+ Go version:        go1.26.10-X:nodwarf5
+ Git commit:        0bab007
+ Built:             Wed Nov 11 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          25.0.18
+  API version:      1.44 (minimum version 1.24)
+  Go version:       go1.26.10-X:nodwarf5
+  Git commit:       eaa0057
+  Built:            Wed Nov 11 00:00:00 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.3.7+unknown
+  GitCommit:        
+ runc:
+  Version:          1.4.3
+  GitCommit:        bb14dabeb7185bb72c8c86735d090dcb20f36587
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+1.0.0: Pulling from akale07/airport-etl
+40748add9f4f: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+286d8c291daa: Pulling fs layer
+28e1758e63bc: Pulling fs layer
+7917e6b6e744: Pulling fs layer
+c3d06ba5c5d1: Pulling fs layer
+0578a9318cfb: Pulling fs layer
+b6663b0b508e: Pulling fs layer
+b9bad19f5def: Pulling fs layer
+95c6dd34b5b8: Pulling fs layer
+c3d06ba5c5d1: Waiting
+0578a9318cfb: Waiting
+b6663b0b508e: Waiting
+b9bad19f5def: Waiting
+95c6dd34b5b8: Waiting
+286d8c291daa: Waiting
+28e1758e63bc: Waiting
+7917e6b6e744: Waiting
+30cf67d7101c: Verifying Checksum
+30cf67d7101c: Download complete
+e3e428093f5e: Verifying Checksum
+e3e428093f5e: Download complete
+286d8c291daa: Verifying Checksum
+286d8c291daa: Download complete
+40748add9f4f: Verifying Checksum
+40748add9f4f: Download complete
+28e1758e63bc: Verifying Checksum
+28e1758e63bc: Download complete
+7917e6b6e744: Verifying Checksum
+7917e6b6e744: Download complete
+0578a9318cfb: Verifying Checksum
+0578a9318cfb: Download complete
+b6663b0b508e: Verifying Checksum
+b6663b0b508e: Download complete
+c3d06ba5c5d1: Verifying Checksum
+c3d06ba5c5d1: Download complete
+b9bad19f5def: Verifying Checksum
+b9bad19f5def: Download complete
+95c6dd34b5b8: Verifying Checksum
+95c6dd34b5b8: Download complete
+40748add9f4f: Pull complete
+30cf67d7101c: Pull complete
+e3e428093f5e: Pull complete
+286d8c291daa: Pull complete
+28e1758e63bc: Pull complete
+7917e6b6e744: Pull complete
+c3d06ba5c5d1: Pull complete
+0578a9318cfb: Pull complete
+b6663b0b508e: Pull complete
+b9bad19f5def: Pull complete
+95c6dd34b5b8: Pull complete
+Digest: sha256:0640fba342b2c525595b201ec91840953519fa138f45a02fb1b7060f04b4e93f
+Status: Downloaded newer image for ghcr.io/akale07/airport-etl:1.0.0
+Airport ETL Pipeline Complete
+-----------------------------
+Airport records read: 500
+Country records read: 249
+Records rejected: 0
+Duplicates removed: 0
+Records filtered: 100
+Airports retained: 400
+Records written: 57
+Elapsed time: 0.0114 seconds
+Output saved to output/airport_counts.csv
+total 4
+-rw-r--r--. 1 root root 982 Dec  1 20:37 airport_counts.csv
+country_code,country_name,airport_count
+AE,United Arab Emirates,1
+AG,Antigua and Barbuda,1
+AQ,Antarctica,4
+AR,Argentina,3
+AU,Australia,2
+AZ,Azerbaijan,3
+BE,Belgium,3
+BF,Burkina Faso,2
+BG,Bulgaria,1
+b00bb76e941e36902b62df05401cf91e9077c714a9a95e59b89df527fd0c2b70  output/airport_counts.csv
